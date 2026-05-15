@@ -6,22 +6,22 @@ export const headerStyles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingVertical: 0,
     flexDirection: 'row',
-    justifyContent: 'flex-end', // Right side ekata bar karanna
+    justifyContent: 'flex-end', 
     alignItems: 'center',
     borderBottomWidth: 1,
     borderBottomColor: 'rgba(0,0,0,0.08)',
-    height: 100, // Header eke height eka fix kireema overflow walata hodayi
+    height: 100, 
   },
   headerRight: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 12,
-    flex: 1, // Full width eka athule ida bedaganna
+    flex: 1, 
     justifyContent: 'flex-end',
   },
   headerTextGroup: {
     marginTop:40,
-    flex: 1, // Name eka diga unath image eka uda yanne nathuwa ida gannawa
+    flex: 1, 
     alignItems: 'flex-end',
   },
   headerName: {

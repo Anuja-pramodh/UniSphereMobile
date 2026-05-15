@@ -8,9 +8,9 @@ export const styles = StyleSheet.create({
   },
   overlay: {
     flex: 1,
-    backgroundColor: 'rgba(0, 0, 0, 0)', // පසුබිම පැහැදිලිව පෙනීමට
-    justifyContent: 'center', // සිරස් අතට මැදට
-    alignItems: 'center', // තිරස් අතට මැදට
+    backgroundColor: 'rgba(0, 0, 0, 0)', 
+    justifyContent: 'center', 
+    alignItems: 'center', 
   },
   centerContent: {
     alignItems: 'center',
@@ -34,14 +34,14 @@ export const styles = StyleSheet.create({
   },
   loadingTrack: {
     height: 4,
-    width: width * 0.6, // ✅ බාර් එකේ දිග මෙතැනින් අඩු කළ හැක (තිරයෙන් 60%)
+    width: width * 0.6, 
     backgroundColor: 'rgba(0, 0, 0, 0.21)',
     borderRadius: 2,
     overflow: 'hidden',
   },
   loadingFill: {
     height: '100%',
-    backgroundColor: '#000000', // ඔබේ තේමාවට අනුව පාට වෙනස් කරන්න
+    backgroundColor: '#000000', 
   },
   statusMsg: {
     color: '#000000',

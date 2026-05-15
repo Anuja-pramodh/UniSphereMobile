@@ -41,11 +41,11 @@ export default function App() {
           }),
         }}
       >
-        {/* Auth & Intro Flow */}
+   
         <Stack.Screen name="Intro" component={Intro} />
         <Stack.Screen name="Login" component={Login} />
 
-        {/* Main App Flow */}
+ 
         <Stack.Screen name="Home" component={Home} />
         <Stack.Screen name="Rewards" component={Rewards} />
         <Stack.Screen name="StudentPortal" component={StudentPortal} />

@@ -106,7 +106,7 @@ const HomeScreen = ({ navigation }) => {
         </View>
       </ScrollView>
 
-      {/* Navbar එකට active tab එක ලෙස Home ලබා දීම */}
+
       <Navbar activeTab="Home" navigation={navigation} />
     </View>
   );

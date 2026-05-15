@@ -10,14 +10,14 @@ import {
   SafeAreaView,
   Alert,
   ImageBackground,
-  Dimensions, // ✅ Added Dimensions import
+  Dimensions,
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import avatar from '../../../assets/images/Menu/avatar.png';
 import FontAwesome6 from '@expo/vector-icons/FontAwesome6';
 import AntDesign from '@expo/vector-icons/AntDesign';
 
-// ✅ Declare height and width at the top so the styles can find them
+
 const { width, height } = Dimensions.get('window');
 const BLUE = '#2563EB';
 
@@ -125,7 +125,7 @@ const ProfileCard = () => {
   );
 };
 
-/* ── Sub-components ── */
+
 const InfoRow = ({ icon, label, value, editable, onChangeText, mono, note }) => (
   <View style={styles.infoRow}>
     <Text style={styles.infoIcon}>{icon}</Text>
@@ -149,12 +149,12 @@ const InfoRow = ({ icon, label, value, editable, onChangeText, mono, note }) => 
 
 const Divider = () => <View style={styles.divider} />;
 
-/* ── Styles ── */
+
 const styles = StyleSheet.create({
   backgroundImage: {
     flex: 1,
-    width: width,   // ✅ Now safe because height/width are defined at the top
-    height: height, // ✅ Now safe
+    width: width,   
+    height: height, 
   },
   safeArea: { 
     flex: 1, 

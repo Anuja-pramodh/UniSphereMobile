@@ -3,7 +3,7 @@ import { StyleSheet, Dimensions, Platform } from 'react-native';
 const { width, height } = Dimensions.get('window');
 
 export const styles = StyleSheet.create({
-  /* ── Screen & Background ── */
+  
   screen: {
     flex: 1,
     backgroundColor: '#ffffff',
@@ -15,10 +15,10 @@ export const styles = StyleSheet.create({
     top: 0,
     left: 0,
     resizeMode: 'cover',
-    zIndex: 0, // අන්තර්ගතයට පිටුපසින් තැබීමට
+    zIndex: 0, 
   },
 
-  /* ── Header ── */
+  
   helpHeader: {
     backgroundColor: '#002855',
     paddingTop: Platform.OS === 'ios' ? 60 : 40,
@@ -41,17 +41,17 @@ export const styles = StyleSheet.create({
     alignSelf: 'center',
   },
 
-  /* ── Body (Fit to one page) ── */
+  
   helpBody: {
     flexGrow: 1,
     paddingHorizontal: 20,
     paddingTop: 10,
     paddingBottom: 200,
     alignItems: 'center',
-    justifyContent: 'center', // අන්තර්ගතය මැදට ගෙන ඒමට
+    justifyContent: 'center', 
   },
 
-  /* ── Intro ── */
+  
   intro: {
     alignItems: 'center',
     marginTop:10,
@@ -70,7 +70,7 @@ export const styles = StyleSheet.create({
     maxWidth: 280,
   },
 
-  /* ── Support Cards ── */
+  
   supportCard: {
     marginTop:15,
     width: '100%',
@@ -92,7 +92,7 @@ export const styles = StyleSheet.create({
     backgroundColor: '#f8fafc',
   },
 
-  /* ── Icon ── */
+  
   iconCircle: {
     width: 60,
     height: 60,
@@ -108,7 +108,7 @@ export const styles = StyleSheet.create({
     resizeMode: 'contain',
   },
 
-  /* ── Card Text ── */
+  
   cardTitle: {
     fontSize: 18,
     fontWeight: '700',
@@ -126,7 +126,7 @@ export const styles = StyleSheet.create({
     color: '#002855',
   },
 
-  /* ── Return Button ── */
+  
   returnBtn: {
     marginTop: 10,
     padding: 10,

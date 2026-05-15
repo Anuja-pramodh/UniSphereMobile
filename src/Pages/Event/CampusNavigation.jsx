@@ -89,19 +89,19 @@ const CampusNavigation = ({ navigation }) => {
     if (isSwitching || activeItem?.id === item.id) return;
     setIsSwitching(true);
 
-    // Pause old video
+    
     await videoRef.current?.pauseAsync().catch(() => {});
 
-    // Fade out video + label
+    
     Animated.parallel([
       Animated.timing(fadeAnim,  { toValue: 0, duration: 220, useNativeDriver: true }),
       Animated.timing(labelAnim, { toValue: 0, duration: 150, useNativeDriver: true }),
     ]).start(() => {
-      // Swap source
+      
       setActiveItem(item);
       setIsPlaying(true);
 
-      // Small delay for new source to mount, then fade in
+      
       setTimeout(() => {
         Animated.parallel([
           Animated.timing(fadeAnim,  { toValue: 1, duration: 280, useNativeDriver: true }),
@@ -113,7 +113,7 @@ const CampusNavigation = ({ navigation }) => {
 
   const handleSelect = async (item) => {
     if (activeItem?.id === item.id) {
-      // Toggle play / pause on same item
+      
       if (isPlaying) {
         await videoRef.current?.pauseAsync().catch(() => {});
         setIsPlaying(false);
@@ -129,7 +129,7 @@ const CampusNavigation = ({ navigation }) => {
   return (
     <SafeAreaView style={styles.safeArea}>
 
-      {/* ── Header ── */}
+      {}
       <View style={styles.header}>
         {navigation && (
           <TouchableOpacity style={styles.backBtn} onPress={() => navigation.goBack()}>
@@ -142,10 +142,10 @@ const CampusNavigation = ({ navigation }) => {
         </View>
       </View>
 
-      {/* ── Video Box ── */}
+      {}
       <View style={styles.videoBox}>
 
-        {/* Fading video layer */}
+        {}
         <Animated.View style={[StyleSheet.absoluteFill, { opacity: fadeAnim }]}>
           <Video
             ref={videoRef}
@@ -161,7 +161,7 @@ const CampusNavigation = ({ navigation }) => {
           />
         </Animated.View>
 
-        {/* Location label overlay */}
+        {}
         <Animated.View style={[styles.videoLabel, { opacity: labelAnim }]}>
           <View style={[styles.labelDot, { backgroundColor: activeItem.color }]} />
           <Text style={styles.labelText}>{activeItem.name}</Text>
@@ -169,7 +169,7 @@ const CampusNavigation = ({ navigation }) => {
 
       </View>
 
-      {/* ── Location List ── */}
+      {}
       <FlatList
         data={navigationData}
         keyExtractor={(item) => item.id}
@@ -217,7 +217,7 @@ const styles = StyleSheet.create({
     paddingTop: Platform.OS === 'android' ? StatusBar.currentHeight : 0,
   },
 
-  // Header
+  
   header: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -247,7 +247,7 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
 
-  // Video Box
+  
   videoBox: {
     width: width - 32,
     height: width - 32,
@@ -288,7 +288,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
 
-  // List
+  
   listContent: {
     paddingHorizontal: 16,
     paddingBottom: 30,

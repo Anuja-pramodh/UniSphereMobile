@@ -13,7 +13,7 @@ const Navbar = ({ activeTab = 'Home' }) => {
 
   return (
     <View style={navStyles.bottomNav}>
-      {/* Rewards Tab */}
+
       <TouchableOpacity 
         style={navStyles.navItem} 
         onPress={() => handleNav('Rewards')}
@@ -28,7 +28,7 @@ const Navbar = ({ activeTab = 'Home' }) => {
         </Text>
       </TouchableOpacity>
       
-      {/* Clubs Tab */}
+
       <TouchableOpacity style={navStyles.navItem} onPress={() => handleNav('Clubs')}>
         <Ionicons 
           name={activeTab === 'Clubs' ? "people" : "people-outline"} 
@@ -40,7 +40,7 @@ const Navbar = ({ activeTab = 'Home' }) => {
         </Text>
       </TouchableOpacity>
 
-      {/* Home Tab */}
+
       <TouchableOpacity style={navStyles.navItem} onPress={() => handleNav('Home')}>
         <Ionicons 
           name={activeTab === 'Home' ? "home" : "home-outline"} 
@@ -52,7 +52,7 @@ const Navbar = ({ activeTab = 'Home' }) => {
         </Text>
       </TouchableOpacity>
 
-      {/* Transit Tab */}
+
       <TouchableOpacity style={navStyles.navItem} onPress={() => handleNav('Transit')}>
         <Ionicons 
           name={activeTab === 'Transit' ? "bus" : "bus-outline"} 
@@ -64,7 +64,7 @@ const Navbar = ({ activeTab = 'Home' }) => {
         </Text>
       </TouchableOpacity>
 
-      {/* Events Tab - Fixed Icons */}
+
       <TouchableOpacity style={navStyles.navItem} onPress={() => handleNav('Event')}>
         <Ionicons 
           name={activeTab === 'Event' ? "calendar" : "calendar-outline"} 

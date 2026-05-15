@@ -64,7 +64,7 @@ const spacesData = [
   { id: '6', title: 'EVENT HALL',      desc: 'Formal venues for conferences and social galas.',    image: require('../../../assets/images/Event/event_hall.png') },
 ];
 
-// ─── Space Card ───────────────────────────────────────────────────────────────
+
 const SpaceCard = ({ item }) => (
   <View style={styles.gridCard}>
     <Image source={item.image} style={styles.gridImage} />
@@ -75,7 +75,7 @@ const SpaceCard = ({ item }) => (
   </View>
 );
 
-// ─── Main Event Screen ────────────────────────────────────────────────────────
+
 const Event = ({ navigation }) => {
   const [modalVisible, setModalVisible]         = useState(false);
   const [selectedFacility, setSelectedFacility] = useState(null);

@@ -6,11 +6,11 @@ const StudentPortal = () => {
   const loadingAnim = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
-    // ✅ ඇනිමේෂන් එක ලූප් (Loop) එකක් ලෙස ක්‍රියාත්මක කිරීම
+    
     Animated.loop(
       Animated.timing(loadingAnim, {
         toValue: 1,
-        duration: 2000, // වේගය අවශ්‍ය පරිදි වෙනස් කරන්න
+        duration: 2000, 
         useNativeDriver: false,
       })
     ).start();
@@ -27,7 +27,7 @@ const StudentPortal = () => {
       style={styles.wrapper}
     >
       <View style={styles.overlay}>
-        {/* මැදට පෙන්වන ප්‍රධාන Container එක */}
+    
         <View style={styles.centerContent}>
           
           <View style={styles.brandSection}>

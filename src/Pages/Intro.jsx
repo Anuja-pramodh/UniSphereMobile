@@ -4,25 +4,25 @@ import { View, StyleSheet, Animated, Dimensions } from 'react-native';
 const { width } = Dimensions.get('window');
 
 const Intro = ({ navigation }) => {
-  // Animation සඳහා අගයන් දෙකක් (Opacity සහ Scale)
+  
   const fadeAnim = useRef(new Animated.Value(0)).current; 
   const scaleAnim = useRef(new Animated.Value(0.3)).current; 
 
   useEffect(() => {
-    // Animations දෙකම එකවර ආරම්භ කිරීම
+    
     Animated.parallel([
       Animated.timing(fadeAnim, {
         toValue: 1,
-        duration: 1500, // තත්පර 1.5ක් ඇතුළත පෙනී යයි
+        duration: 1500, 
         useNativeDriver: true,
       }),
       Animated.spring(scaleAnim, {
         toValue: 1,
-        friction: 4, // Bounce ගතිය පාලනය කිරීමට
+        friction: 4, 
         useNativeDriver: true,
       }),
     ]).start(() => {
-      // Animation එක ඉවර වී තත්පර 1කට පසු Login එකට යන්න
+      
       setTimeout(() => {
         navigation.replace('Login');
       }, 1000);
@@ -32,7 +32,7 @@ const Intro = ({ navigation }) => {
   return (
     <View style={styles.container}>
       <Animated.Image
-        source={require('../../assets/images/unisphere-logo2.png')} // ඔයාගේ Logo එකේ path එක
+        source={require('../../assets/images/unisphere-logo2.png')} 
         style={[
           styles.logo,
           {
@@ -49,12 +49,12 @@ const Intro = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#FFFFFF', // සම්පූර්ණ සුදු පසුබිම
+    backgroundColor: '#FFFFFF', 
     justifyContent: 'center',
     alignItems: 'center',
   },
   logo: {
-    width: width * 0.8, // Screen එකෙන් 60% ක ප්‍රමාණයක්
+    width: width * 0.8, 
     height: width * 0.8,
   },
 });

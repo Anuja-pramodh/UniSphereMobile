@@ -17,7 +17,7 @@ const Rewards = ({ navigation }) => {
       
       <Header/>
 
-      {/* SafeAreaView එකෙන් top edge එක අයින් කරලා තියෙන්නේ සුදු පටිය මැකීමට */}
+
       <SafeAreaView style={{ flex: 1 }} edges={['bottom', 'left', 'right']}>
         <View style={rewardStyles.mainWrapper}>
           
@@ -25,7 +25,7 @@ const Rewards = ({ navigation }) => {
             showsVerticalScrollIndicator={false} 
             contentContainerStyle={rewardStyles.scrollPadding}
           >
-            {/* --- Point Balance Card (Hero Section) --- */}
+
             <View style={rewardStyles.heroSection}>
               <LinearGradient
                 colors={['#00193c', '#002d62']}
@@ -44,7 +44,7 @@ const Rewards = ({ navigation }) => {
                   </View>
                 </View>
 
-                {/* Quick Actions */}
+   
                 <View style={rewardStyles.actionRow}>
                   <TouchableOpacity style={rewardStyles.primaryAction}onPress={() => navigation.navigate('')} >
                     <MaterialCommunityIcons name="qrcode-scan" size={18} color="#001d34" />
@@ -61,7 +61,7 @@ const Rewards = ({ navigation }) => {
               </LinearGradient>
             </View>
 
-            {/* --- Redeem Section Header --- */}
+
             <View style={rewardStyles.sectionHeader}>
               <View>
                 <Text style={rewardStyles.sectionTitle}>Featured Rewards</Text>
@@ -70,7 +70,6 @@ const Rewards = ({ navigation }) => {
               <TouchableOpacity><Text style={rewardStyles.seeAll}>See all</Text></TouchableOpacity>
             </View>
 
-            {/* --- Rewards List --- */}
             <RewardCard 
               category="CAMPUS DINING" 
               name="Free Campus Coffee" 
@@ -86,7 +85,7 @@ const Rewards = ({ navigation }) => {
               isLocked={true}
             />
 
-            {/* --- Recent Activity Section --- */}
+       
             <Text style={rewardStyles.activityHeader}>Recent Activity</Text>
             <View style={rewardStyles.activityContainer}>
               <ActivityItem 
@@ -108,7 +107,6 @@ const Rewards = ({ navigation }) => {
             </View>
           </ScrollView>
 
-          {/* Bottom Navbar */}
         </View>
       </SafeAreaView>
       <Navbar activeTab="Rewards" navigation={navigation} />
@@ -116,7 +114,7 @@ const Rewards = ({ navigation }) => {
   );
 };
 
-// --- Sub-components ---
+
 const RewardCard = ({ category, name, cost, img, isLocked }) => (
   <TouchableOpacity style={rewardStyles.card} activeOpacity={0.8}>
     <Image source={{ uri: img }} style={rewardStyles.rewardImg} />

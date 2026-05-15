@@ -18,23 +18,23 @@ const ForgotPassword = ({ navigation }) => {
   return (
     <SafeAreaView style={styles.screen}>
 
-      {/* Background */}
+
       <ImageBackground source={bgImage} style={styles.bgImage}>
 
-        {/* Center Container */}
+  
         <View style={styles.center}>
 
-          {/* Card */}
+         
           <View style={styles.card}>
 
-            {/* Top Icon Area */}
+       
             <View style={styles.header}>
               <View style={styles.iconCircle}>
                 <Image source={resetIcon} style={styles.icon} />
               </View>
             </View>
 
-            {/* Content */}
+   
             <View style={styles.body}>
               <Text style={styles.title}>Reset Your Password</Text>
 
@@ -44,7 +44,7 @@ const ForgotPassword = ({ navigation }) => {
                 and restore access to your account.
               </Text>
 
-              {/* Button */}
+        
               <TouchableOpacity
                 style={styles.button}
                 onPress={() => navigation.navigate("HelpCenter")}
@@ -53,7 +53,6 @@ const ForgotPassword = ({ navigation }) => {
                 <Text style={styles.buttonText}>Contact Help Service</Text>
               </TouchableOpacity>
 
-              {/* Back */}
               <TouchableOpacity
                 style={styles.backRow}
                 onPress={() => navigation.navigate("Login")}

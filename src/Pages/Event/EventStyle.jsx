@@ -4,7 +4,7 @@ const { width, height } = Dimensions.get("window");
 const cardWidth = (width - 48) / 2;
 
 const styles = StyleSheet.create({
-  // ─── Base ─────────────────────────────────────────────────────────────────
+  
   container: {
     flex: 1,
     backgroundColor: "#FFF",
@@ -25,7 +25,7 @@ const styles = StyleSheet.create({
     paddingTop: 10,
   },
 
-  // ─── Banner ───────────────────────────────────────────────────────────────
+  
   banner: {
     margin: 16,
     borderRadius: 15,
@@ -71,7 +71,7 @@ mapNavBtnText: {
   color: '#000000',
   letterSpacing: 0.2,
 },
-  // ─── Sections ─────────────────────────────────────────────────────────────
+  
   sectionHeader: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -84,7 +84,7 @@ mapNavBtnText: {
   viewMap: { color: "#1A46BE", fontSize: 13, fontWeight: "600" },
 
 
-  // ─── Facilities ───────────────────────────────────────────────────────────
+  
   facilityItem: { alignItems: "center", marginRight: 15 },
   facilityIcon: {
     width: 65,
@@ -104,7 +104,7 @@ mapNavBtnText: {
     fontWeight: "500",
   },
 
-  // ─── Events ───────────────────────────────────────────────────────────────
+  
   eventCard: {
     flexDirection: "row",
     backgroundColor: "rgba(255, 255, 255, 0.9)",
@@ -132,7 +132,7 @@ mapNavBtnText: {
   locRow: { flexDirection: "row", alignItems: "center", marginTop: 4 },
   eventLoc: { fontSize: 12, color: "#8E8E93" },
 
-  // ─── Campus Spaces Grid ───────────────────────────────────────────────────
+  
   gridContainer: {
     flexDirection: "row",
     flexWrap: "wrap",
@@ -159,7 +159,7 @@ mapNavBtnText: {
   },
   gridDesc: { fontSize: 11, color: "#8E8E93", lineHeight: 14 },
 
-  // ─── Facility Detail Modal ────────────────────────────────────────────────
+  
   modalOverlay: {
     flex: 1,
     backgroundColor: "rgba(0, 0, 0, 0.7)",
@@ -212,7 +212,7 @@ mapNavBtnText: {
   },
   modalTagText: { fontSize: 11, color: "#555", fontWeight: "600" },
 
-  // ─── Campus Navigation Map Modal ──────────────────────────────────────────
+  
   mapContainer: {
     flex: 1,
     backgroundColor: "#F8F8FC",
@@ -277,7 +277,7 @@ mapNavBtnText: {
     color: "#8E8E93",
   },
 
-  // ─── Video Player Modal ───────────────────────────────────────────────────
+  
   videoContainer: {
     flex: 1,
     backgroundColor: "#000000",
@@ -313,7 +313,7 @@ mapNavBtnText: {
     width: "100%",
   },
 
-  // ─── Bottom Nav Wrapper ───────────────────────────────────────────────────
+  
   navWrapper: {
     position: "absolute",
     bottom: 0,

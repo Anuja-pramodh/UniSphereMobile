@@ -26,7 +26,7 @@ export const styles = StyleSheet.create({
     marginBottom: 5,
   },
 
-  // Search
+  
   searchContainer: {
     flexDirection: "row",
     alignItems: "center",
@@ -43,7 +43,7 @@ export const styles = StyleSheet.create({
     marginLeft: 10,
   },
 
-  // Filters
+
   filterWrapper: {
     marginTop: 20,
     marginBottom: 10,
@@ -59,7 +59,7 @@ export const styles = StyleSheet.create({
   filterText: { color: "#43474f", fontWeight: "600" },
   activeFilterText: { color: "#FFFFFF" },
 
-  // Sections Header
+  
   sectionHeader: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -71,7 +71,7 @@ export const styles = StyleSheet.create({
   sectionTitle: { fontSize: 20, fontWeight: "800", color: "#00193c" },
   seeAll: { color: "#14629a", fontWeight: "600", fontSize: 14 },
 
-  // Your Clubs (Horizontal)
+  
   myClubCard: {
     width: 180,
     backgroundColor: "#ffffff80",
@@ -92,7 +92,7 @@ export const styles = StyleSheet.create({
     marginBottom: 12,
   },
 
-  // Requested Clubs
+  
   requestedCard: {
     flexDirection: "row",
     justifyContent: "space-between",
@@ -112,7 +112,7 @@ export const styles = StyleSheet.create({
     marginRight: 12,
   },
 
-  // Main Card
+  
   card: {
     backgroundColor: "#f2f4f6",
     marginHorizontal: 20,
@@ -157,7 +157,7 @@ export const styles = StyleSheet.create({
   },
   joinBtnText: { color: "#FFFFFF", fontWeight: "700", fontSize: 14 },
 
-  // Modal / Popup
+  
   modalOverlay: {
     flex: 1,
     backgroundColor: "rgba(0,0,0,0.7)",

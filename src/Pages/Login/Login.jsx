@@ -55,10 +55,10 @@ const Login = ({ navigation }) => {
           style={{ flex: 1 }}
         >
           <TouchableWithoutFeedback onPress={Keyboard.dismiss}>
-            {/* mainWrapper එකට justifyContent: 'center' තිබිය යුතුය */}
+          
             <View style={[loginStyles.mainWrapper, { justifyContent: 'center', paddingHorizontal: 25 }]}>
 
-              {/* Top Section: Logo centered */}
+         
               <View style={[loginStyles.topSection, { alignItems: 'center', marginBottom: 30 }]}>
                 <Image
                   source={require('../../../assets/images/unisphere-logo2.png')}
@@ -68,7 +68,7 @@ const Login = ({ navigation }) => {
                 <Text style={loginStyles.portalText}>Campus Management Portal</Text>
               </View>
 
-              {/* Form Section */}
+             
               <View style={loginStyles.formSection}>
                 <Text style={loginStyles.welcomeHeader}>Welcome</Text>
                 <Text style={loginStyles.credentialText}>
@@ -139,7 +139,7 @@ const Login = ({ navigation }) => {
                   )}
                 </TouchableOpacity>
 
-                {/* Bottom Center Aligning */}
+               
                 <View style={{ alignItems: 'center', marginTop: 20 }}>
                     <View style={loginStyles.secureRow}>
                       <MaterialIcons name="verified-user" size={16} color={COLORS.secureIcon} />

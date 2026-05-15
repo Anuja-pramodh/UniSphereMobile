@@ -1,6 +1,6 @@
 import { StyleSheet, Dimensions, Platform } from "react-native";
 
-// Screen එකේ නියමිත මිනුම් ලබා ගැනීම
+
 const { width, height } = Dimensions.get("window");
 
 export default StyleSheet.create({
@@ -10,29 +10,29 @@ export default StyleSheet.create({
   },
 
   bgImage: {
-    // පින්තූරය මුළු තිරයම වැසෙන සේ සැකසීම
+    
     position: "absolute",
     width: width,
     height: height,
     top: 0,
     left: 0,
-    zIndex: -1, // අන්තර්ගතයට පිටුපසින් තැබීමට
+    zIndex: -1, 
   },
 
   center: {
     flex: 1,
     justifyContent: "center",
     alignItems: "center",
-    paddingHorizontal: 25, // දෙපසින් ඉඩ තැබීමට
+    paddingHorizontal: 25, 
   },
 
   card: {
     width: "100%",
-    backgroundColor: "rgba(255, 255, 255, 0.95)", // මඳක් විනිවිද පෙනෙන ලෙස (Glassmorphism effect)
+    backgroundColor: "rgba(255, 255, 255, 0.95)", 
     borderRadius: 25,
     overflow: "hidden",
     
-    // Shadow settings
+    
     ...Platform.select({
       ios: {
         shadowColor: "#000",
@@ -92,7 +92,7 @@ export default StyleSheet.create({
   button: {
     flexDirection: "row",
     backgroundColor: "#003366",
-    height: 55, // ස්ථාවර උසක් ලබා දීම වඩාත් වෘත්තීය වේ
+    height: 55, 
     borderRadius: 12,
     alignItems: "center",
     justifyContent: "center",
@@ -116,7 +116,7 @@ export default StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     marginTop: 25,
-    paddingBottom: 20, // පහළින් මඳක් ඉඩ තැබීමට
+    paddingBottom: 20, 
   },
 
   backIcon: {

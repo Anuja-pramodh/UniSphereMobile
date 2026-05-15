@@ -5,7 +5,7 @@ const { width, height } = Dimensions.get('window');
 export const rewardStyles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "transparent", // සුදු පටිය අයින් කිරීමට
+    backgroundColor: "transparent", 
   },
   bgImage: {
     position: "absolute",
@@ -24,11 +24,11 @@ export const rewardStyles = StyleSheet.create({
     backgroundColor: 'transparent',
   },
   scrollPadding: {
-    paddingTop: 10, // Header එකට යටින් content පටන් ගැනීමට
+    paddingTop: 10, 
     paddingBottom: 120,
   },
 
-  // --- Hero Section (Blue Card) ---
+  
   heroSection: {
     paddingHorizontal: 16,
     marginTop: 10,

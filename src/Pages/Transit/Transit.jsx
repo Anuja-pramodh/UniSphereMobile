@@ -4,7 +4,7 @@ import { WebView } from "react-native-webview";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 
-// Components Import කිරීම
+
 import Header from "../../components/Header/Header"; 
 import Navbar from "../../components/Navbar/Navbar";
 import { styles } from "./TransitStyle";
@@ -32,7 +32,7 @@ const ROUTES = [
 export default function Transit({ navigation }) {
   const [activeRoute, setActiveRoute] = useState(0);
 
-  // iframe code for the WebView
+
   const mapHTML = `
     <html>
       <body style="margin:0; padding:0; background-color: #f0f0f0;">
@@ -59,7 +59,7 @@ export default function Transit({ navigation }) {
         <Text style={styles.subtitle}>Real-time campus shuttle tracking</Text>
       </View>
 
-      {/* 3. MAP SECTION */}
+
       <View style={styles.mapWrapper}>
         <WebView
           originWhitelist={['*']}
@@ -72,7 +72,7 @@ export default function Transit({ navigation }) {
         </View>
       </View>
 
-      {/* 4. LIST SECTION */}
+
       <ScrollView 
         style={styles.listContainer} 
         showsVerticalScrollIndicator={false}
@@ -102,7 +102,6 @@ export default function Transit({ navigation }) {
         ))}
       </ScrollView>
 
-      {/* 5. BOTTOM NAVBAR */}
       <Navbar activeTab="Transit" navigation={navigation} />
     </View>
   );

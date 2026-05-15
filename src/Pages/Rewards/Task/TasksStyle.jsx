@@ -8,15 +8,15 @@ export const taskStyles = StyleSheet.create({
     backgroundColor: '#f7f9fb' 
   },
   
-  // --- Scroll & Layout ---
+  
   scrollContent: { 
     paddingHorizontal: 20, 
-    // Header එකට ඉඩ තබා ScrollView එක පටන් ගැනීමට
+    
     paddingTop: 110, 
     paddingBottom: 100 
   },
 
-  // --- Hero Banner Section ---
+  
   heroCard: { 
     height: 200, 
     borderRadius: 24, 
@@ -65,7 +65,7 @@ export const taskStyles = StyleSheet.create({
     lineHeight: 18
   },
 
-  // --- Stats Overview (Asymmetric) ---
+  
   statsContainer: { 
     flexDirection: 'row', 
     gap: 12, 
@@ -131,7 +131,7 @@ export const taskStyles = StyleSheet.create({
     borderRadius: 2 
   },
 
-  // --- Section Header ---
+  
   sectionHeader: { 
     marginTop: 30, 
     marginBottom: 15,
@@ -150,7 +150,7 @@ export const taskStyles = StyleSheet.create({
     marginTop: 2
   },
 
-  // --- Task Card Styling ---
+  
   taskGrid: { 
     gap: 15 
   },

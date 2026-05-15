@@ -11,7 +11,7 @@ import {
 } from 'react-native';
 import { styles } from './HelpCenterStyles';
 
-// පින්තූර කැඳවීම (ඔබ ලබා දුන් Paths)
+
 const bgImage = require('../../../assets/images/background.png');
 const phoneIcon = require('../../../assets/images/HelpCenter/phone-icon.png');
 const emailIcon = require('../../../assets/images/HelpCenter/mail-icon.png');
@@ -28,10 +28,9 @@ const HelpCenter = ({ navigation }) => {
     <View style={styles.screen}>
       <StatusBar barStyle="light-content" backgroundColor="#002855" />
       
-      {/* Background Image - Full Screen */}
-      <Image source={bgImage} style={styles.bgImage} />
 
-      {/* Blue Header Section */}
+      <Image source={bgImage} style={styles.bgImage} />
+    
       <View style={styles.helpHeader}>
         <SafeAreaView>
           <Text style={styles.headerTitle}>Unisphere Support Center</Text>
@@ -42,13 +41,13 @@ const HelpCenter = ({ navigation }) => {
         </SafeAreaView>
       </View>
 
-      {/* Body Content - One Page Fit */}
+
       <ScrollView
         contentContainerStyle={styles.helpBody}
         showsVerticalScrollIndicator={false}
         bounces={false}
       >
-        {/* Intro */}
+      
         <View style={styles.intro}>
           <Text style={styles.introTitle}>Need help?</Text>
           <Text style={styles.introSubtitle}>
@@ -57,7 +56,7 @@ const HelpCenter = ({ navigation }) => {
           </Text>
         </View>
 
-        {/* Campus Hotline Card */}
+
         <View style={styles.supportCard}>
           <View style={styles.iconCircle}>
             <Image source={phoneIcon} style={styles.iconImg} />
@@ -69,7 +68,7 @@ const HelpCenter = ({ navigation }) => {
           </TouchableOpacity>
         </View>
 
-        {/* Email Support Card */}
+   
         <View style={[styles.supportCard, styles.supportCardAlt]}>
           <View style={styles.iconCircle}>
             <Image source={emailIcon} style={styles.iconImg} />
@@ -81,7 +80,7 @@ const HelpCenter = ({ navigation }) => {
           </TouchableOpacity>
         </View>
 
-        {/* Return to Login */}
+    
         <TouchableOpacity
           style={styles.returnBtn}
           onPress={() => navigation?.navigate('Login')}

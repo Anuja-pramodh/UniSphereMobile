@@ -5,7 +5,10 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
     "ios": {
       "supportsTablet": true
     },
@@ -13,20 +16,19 @@
       "adaptiveIcon": {
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true,
-      "package": "com.anonymous.UnisphereMobile"
+      "package": "com.anujapramodh001.UnisphereMobile"
     },
     "web": {},
     "extra": {
       "eas": {
-        "projectId": "0880ff5c-2576-4462-bf59-a81c2b667345"
+        "projectId": "f8affbd8-5dcd-4870-95e6-af50ac7e7b9d"
       }
     },
     "runtimeVersion": {
       "policy": "appVersion"
     },
     "updates": {
-      "url": "https://u.expo.dev/0880ff5c-2576-4462-bf59-a81c2b667345"
+      "url": "https://u.expo.dev/f8affbd8-5dcd-4870-95e6-af50ac7e7b9d"
     }
   }
 }

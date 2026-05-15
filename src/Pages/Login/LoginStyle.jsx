@@ -30,7 +30,7 @@ export const loginStyles = StyleSheet.create({
     paddingHorizontal: width * 0.08,
   },
 
-  // ── Top Branding ──
+  
   topSection: {
     alignItems: 'center',
     justifyContent: 'center',
@@ -51,7 +51,7 @@ export const loginStyles = StyleSheet.create({
     marginBottom:20,
   },
 
-  // ── Login Form ──
+  
   formSection: {
     flex: 1,
     justifyContent: 'flex-start',
@@ -127,7 +127,7 @@ export const loginStyles = StyleSheet.create({
     fontWeight: '700',
   },
 
-  // ── OR Divider ──
+  
   orText: {
     textAlign: 'center',
     color: COLORS.textSecondary,
@@ -135,7 +135,7 @@ export const loginStyles = StyleSheet.create({
     marginBottom: 12,
   },
 
-  // ── Create Account ──
+  
   createAccount: {
     textAlign: 'center',
     color: '003366',
@@ -144,7 +144,7 @@ export const loginStyles = StyleSheet.create({
     marginBottom: 25,
   },
 
-  // ── Secure Row ──
+  
   secureRow: {
     flexDirection: 'row',
     justifyContent: 'center',
@@ -160,7 +160,7 @@ export const loginStyles = StyleSheet.create({
     marginLeft: 6,
   },
 
-  // ── Help Center ──
+  
   helpCenterText: {
     textAlign: 'center',
     color: COLORS.textSecondary,

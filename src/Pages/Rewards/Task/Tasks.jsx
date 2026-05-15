@@ -3,7 +3,7 @@ import { View, Text, Image, ScrollView, TouchableOpacity, Dimensions, Alert } fr
 import { StatusBar } from 'expo-status-bar';
 import { MaterialIcons, MaterialCommunityIcons } from '@expo/vector-icons';
 
-// Styles සහ Components import කිරීම
+
 import { taskStyles } from './TasksStyle'; 
 import { rewardStyles } from '../RewardsStyle';
 import Header from '../../../components/Header/Header'; 
@@ -22,13 +22,13 @@ const Tasks = ({ navigation }) => {
     <View style={taskStyles.container}>
       <StatusBar style="dark" translucent backgroundColor="transparent" />
       
-      {/* 1. Background Image */}
+   
       <Image 
         source={require('../../../../assets/images/background.png')} 
         style={rewardStyles.bgImage} 
       />
 
-      {/* 2. Fixed Header */}
+   
       <View style={rewardStyles.headerFixed}>
         <Header 
           name="Anuja Pramodh" 
@@ -37,13 +37,13 @@ const Tasks = ({ navigation }) => {
         />
       </View>
 
-      {/* 3. Main Scrollable Content (මැද කොටස) */}
+      
       <ScrollView 
         showsVerticalScrollIndicator={false} 
         contentContainerStyle={taskStyles.scrollContent}
       >
         
-        {/* Hero Banner */}
+        
         <View style={taskStyles.heroCard}>
           <Image 
             source={{ uri: 'https://images.unsplash.com/photo-1541339907198-e08756dee81c?w=800' }} 
@@ -56,7 +56,7 @@ const Tasks = ({ navigation }) => {
           </View>
         </View>
 
-        {/* Stats Section */}
+   
         <View style={taskStyles.statsContainer}>
           <View style={taskStyles.mainStatBox}>
             <Text style={taskStyles.statLabel}>Current Standing</Text>
@@ -67,7 +67,7 @@ const Tasks = ({ navigation }) => {
           </View>
         </View>
 
-        {/* Section Header */}
+     
         <View style={taskStyles.sectionHeader}>
           <View>
             <Text style={taskStyles.sectionTitle}>Available Tasks</Text>
@@ -75,7 +75,7 @@ const Tasks = ({ navigation }) => {
           </View>
         </View>
 
-        {/* Tasks Grid */}
+    
         <View style={taskStyles.taskGrid}>
           <TaskCard 
             icon="school" 
@@ -104,14 +104,14 @@ const Tasks = ({ navigation }) => {
 
       </ScrollView>
 
-      {/* 4. Fixed Navbar (යටම ස්ථාවරව පවතින කොටස) */}
+      
       <Navbar activeTab="Tasks" navigation={navigation} />
 
     </View>
   );
 };
 
-// --- Sub Component: Task Card ---
+
 const TaskCard = ({ icon, points, title, desc, btnText, isCompleted, onPress }) => (
   <View style={[taskStyles.card, isCompleted && taskStyles.completedCard]}>
     <View style={taskStyles.cardTop}>

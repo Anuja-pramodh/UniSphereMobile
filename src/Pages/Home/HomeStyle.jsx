@@ -1,6 +1,6 @@
 import { StyleSheet, Dimensions } from 'react-native';
 
-// 1. Extract device dimensions to fix the 'width/height' ReferenceError
+
 const { width, height } = Dimensions.get('window');
 
 export const COLORS = {
@@ -10,7 +10,7 @@ export const COLORS = {
   textMain: '#000000',
   textSecondary: 'rgba(0,0,0,0.5)',
   border: 'rgba(0,0,0,0.08)',
-  // Added a glass-effect white for transparent sections
+  
   glassWhite: 'rgba(255, 255, 255, 0.85)', 
 };
 
@@ -31,7 +31,7 @@ export const homeStyles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingTop: 20,
     paddingBottom: 14,
-    // Transparent so the background image shows through
+    
     backgroundColor: 'transparent', 
   },
   welcomeText: {
@@ -50,7 +50,7 @@ export const homeStyles = StyleSheet.create({
     marginTop: 16,
     borderRadius: 18,
     padding: 20,
-    // Add shadow so it sits on top of the background image
+    
     elevation: 5,
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 2 },
@@ -86,7 +86,7 @@ export const homeStyles = StyleSheet.create({
     gap: 12,
   },
   featureCard: {
-    backgroundColor: COLORS.glassWhite, // Semi-transparent card
+    backgroundColor: COLORS.glassWhite, 
     borderRadius: 14,
     flexDirection: 'row',
     overflow: 'hidden',
